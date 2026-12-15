@@ -4,6 +4,14 @@
 
 # 🏴‍☠️ Lupin — Telegram Bot for qBittorrent Control
 
+<div align="center">
+
+### 🚧 Work in Progress 🚧
+
+This repository is under active development. New features, improvements, and bug fixes are being added regularly.
+
+</div>
+
 **Zero-dependency Python bot (`python:3.12-slim`) to control your qBittorrent server from Telegram via Docker Compose.**
 
 [![Python](https://img.shields.io/badge/Python-3.12--slim-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://hub.docker.com/_/python)
